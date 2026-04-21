@@ -87,3 +87,6 @@
 .textPreWrap {
   white-space: pre-wrap;
 }
+:global(body) {
+  font-size: 8px !important;
+}
